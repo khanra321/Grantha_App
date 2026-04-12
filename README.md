@@ -1,5 +1,6 @@
 # ग्रन्थकोशः (Granthakosha)
 
+## Download App [ग्रन्थकोशः](https://github.com/khanra321/Grantha_App/releases/download/v1.0/app-release.apk)
 
 
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
