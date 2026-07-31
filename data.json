@@ -1,0 +1,798 @@
+{
+  "labels": {
+    "author": "रचयिता",
+    "book": "ग्रन्थः",
+    "type": "प्रकारः",
+    "chapter": "विभागाः",
+    "source": "उत्सः",
+    "hero": "नायकः",
+    "heroine": "नायिका"
+  },
+  "data": [
+    {
+      "author": {
+        "en": "Kalidasa",
+        "dev": "कालिदासः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Kumarsambhava",
+            "dev": "कुमारसम्भवम्"
+          },
+          "type": "महाकाव्यम्",
+          "chapter": "१७ (सर्गाः)",
+          "source": "शिवपुराणम्",
+          "hero": "शिवः",
+          "heroine": "पार्वती"
+        },
+        {
+          "name": {
+            "en": "Raghuvansa",
+            "dev": "रघुवंशम्"
+          },
+          "type": "महाकाव्यम्",
+          "chapter": "१९ (सर्गाः)",
+          "source": "रामायणम्",
+          "hero": "रामचन्द्रः",
+          "heroine": "सीता"
+        },
+        {
+          "name": {
+            "en": "Malavikagnimitra",
+            "dev": "मालविकाग्निमित्रम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "५ (अङ्काः)",
+          "source": "पुराणम्",
+          "hero": "अग्निमित्रः",
+          "heroine": "मालविका"
+        },
+        {
+          "name": {
+            "en": "Vikramorvashiya",
+            "dev": "विक्रमोर्वशीयम्"
+          },
+          "type": "त्रोटकम्",
+          "chapter": "५ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "पुरूरवा",
+          "heroine": "ऊर्वशी"
+        },
+        {
+          "name": {
+            "en": "Abhijnanshakuntala",
+            "dev": "अभिज्ञानशकुन्तलम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "७ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "दुष्यन्तः",
+          "heroine": "शकुन्तला"
+        },
+        {
+          "name": {
+            "en": "Meghaduta",
+            "dev": "मेघदूतम्"
+          },
+          "type": "खण्डकाव्यम्",
+          "chapter": "२ (मेघौ)",
+          "source": "",
+          "hero": "यक्षः",
+          "heroine": "यक्षप्रिया"
+        },
+        {
+          "name": {
+            "en": "Ritusanhara",
+            "dev": "ऋतुसंहारम्"
+          },
+          "type": "खण्डकाव्यम्",
+          "chapter": "६ (सर्गाः)",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Bhasa",
+        "dev": "भासः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Pratima",
+            "dev": "प्रतिमा"
+          },
+          "type": "नाटकम्",
+          "chapter": "७ (अङ्काः)",
+          "source": "रामायणम्",
+          "hero": "रामचन्द्रः",
+          "heroine": "सीता"
+        },
+        {
+          "name": {
+            "en": "Abhisheka",
+            "dev": "अभिषेकः"
+          },
+          "type": "नाटकम्",
+          "chapter": "६ (अङ्काः)",
+          "source": "रामायणम्",
+          "hero": "रामचन्द्रः",
+          "heroine": "सीता"
+        },
+        {
+          "name": {
+            "en": "Dutavakya",
+            "dev": "दूतवाक्यम्"
+          },
+          "type": "व्यायोगः",
+          "chapter": "१ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "श्रीकृष्णः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Dutaghatotkacha",
+            "dev": "दूतघटोत्कचम्"
+          },
+          "type": "अङ्कः",
+          "chapter": "१ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "घटोत्कच",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Madhyamvyayoga",
+            "dev": "मध्यमव्यायोग"
+          },
+          "type": "व्यायोगः",
+          "chapter": "१ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "भीमः",
+          "heroine": "हिडिम्बा"
+        },
+        {
+          "name": {
+            "en": "Urubhanga",
+            "dev": "ऊरुभङ्गम्"
+          },
+          "type": "व्यायोगः",
+          "chapter": "१ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "भीमः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Karnabhara",
+            "dev": "कर्णभारम्"
+          },
+          "type": "व्यायोगः",
+          "chapter": "१ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "कर्णः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Pancharatra",
+            "dev": "पञ्चरात्रम्"
+          },
+          "type": "समवकारः",
+          "chapter": "३ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "द्रोणाचार्यः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Balacharita",
+            "dev": "बालचरितम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "५ (अङ्काः)",
+          "source": "हरिवंशम्",
+          "hero": "श्रीकृष्णः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Pratijnayougandharayan",
+            "dev": "प्रतिज्ञायौगन्धरायणम्"
+          },
+          "type": "प्रकरणम्",
+          "chapter": "४ (अङ्काः)",
+          "source": "वृहत्कथा",
+          "hero": "यौगन्धरायणः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Swapnavasavdatta",
+            "dev": "स्वप्नवासवदत्तम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "६ (अङ्काः)",
+          "source": "वृहत्कथा",
+          "hero": "उदयनः",
+          "heroine": "वासवदत्ता"
+        },
+        {
+          "name": {
+            "en": "Avimaraka",
+            "dev": "अविमारकम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "६ (अङ्काः)",
+          "source": "लोककथा",
+          "hero": "विष्णुसेनः",
+          "heroine": "कुरङ्गी"
+        },
+        {
+          "name": {
+            "en": "Charudatta",
+            "dev": "चारुदत्तम्"
+          },
+          "type": "प्रकरणम्",
+          "chapter": "४ (अङ्काः)",
+          "source": "लोककथा",
+          "hero": "चारुदत्तः",
+          "heroine": "वसन्तसेना"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Vishakhdatta",
+        "dev": "विशाखदत्तः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Mudrarakshasa",
+            "dev": "मुद्राराक्षसम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "७ (अङ्काः)",
+          "source": "इतिहासः",
+          "hero": "चाणक्यः",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Bharavi",
+        "dev": "भारविः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Kiratarjuniya",
+            "dev": "किरातार्जुनीयम्"
+          },
+          "type": "महाकाव्यम्",
+          "chapter": "१८ (सर्गाः)",
+          "source": "महाभारतम्",
+          "hero": "अर्जुनः",
+          "heroine": "द्रौपदी"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Magha",
+        "dev": "माघः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Shishupalabadha",
+            "dev": "शिशुपालबधम्"
+          },
+          "type": "महाकाव्यम्",
+          "chapter": "२० (सर्गाः)",
+          "source": "",
+          "hero": "श्रीकृष्णः",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Shriharsha",
+        "dev": "श्रीहर्षः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Naishadhacharita",
+            "dev": "नैषधचरितम्"
+          },
+          "type": "महाकाव्यम्",
+          "chapter": "२२ (सर्गाः)",
+          "source": "",
+          "hero": "नलः",
+          "heroine": "दमयन्ती"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Shudraka",
+        "dev": "शूद्रकः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Mrichchhakatika",
+            "dev": "मृच्छकटिकम्"
+          },
+          "type": "प्रकरणम्",
+          "chapter": "१० (अङ्काः)",
+          "source": "चारुदत्तम् (भासः)",
+          "hero": "चारुदत्तः",
+          "heroine": "वसन्तसेना"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Banabhatta",
+        "dev": "वाणभट्टः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Harshacharitam",
+            "dev": "हर्षचरितम्"
+          },
+          "type": "आख्यायिका",
+          "chapter": "८ (उच्छ्वासाः)",
+          "source": "इतिहासः",
+          "hero": "हर्षवर्धनः",
+          "heroine": ""
+        },
+        {
+          "name": {
+            "en": "Kadambari",
+            "dev": "कादम्बरी"
+          },
+          "type": "कथा",
+          "chapter": "२ (कथे)",
+          "source": "वृहत्कथा",
+          "hero": "चन्द्रापीड",
+          "heroine": "कादम्बरी"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Dandi",
+        "dev": "दण्डी"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Dashakumarcharita",
+            "dev": "दशकुमारचरितम्"
+          },
+          "type": "आख्यायिका",
+          "chapter": "२ (पीठिके)",
+          "source": "",
+          "hero": "राजवाहनः",
+          "heroine": "अवन्तीसुन्दरी"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Bhavabhuti",
+        "dev": "भवभूति"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Malatimadhava",
+            "dev": "मालतीमाधवम्"
+          },
+          "type": "प्रकरणम्",
+          "chapter": "१० (अङ्काः)",
+          "source": "वृहत्कथा",
+          "hero": "माधवः",
+          "heroine": "मालती"
+        },
+        {
+          "name": {
+            "en": "Mahaviracharita",
+            "dev": "महावीरचरितम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "७ (अङ्काः)",
+          "source": "रामायणम्",
+          "hero": "रामचन्द्रः",
+          "heroine": "सीता"
+        },
+        {
+          "name": {
+            "en": "Uttararamacharita",
+            "dev": "उत्तररामचरितम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "७ (अङ्काः)",
+          "source": "रामायणम्",
+          "hero": "रामचन्द्रः",
+          "heroine": "सीता"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Bhattanarayana",
+        "dev": "भट्टनारायणः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Venisanhara",
+            "dev": "वेणीसंहारम्"
+          },
+          "type": "नाटकम्",
+          "chapter": "६ (अङ्काः)",
+          "source": "महाभारतम्",
+          "hero": "भीमः",
+          "heroine": "द्रौपदी"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Shriharsha (Harshadeva)",
+        "dev": "श्रीहर्ष (हर्षदेव)"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Ratnavali",
+            "dev": "रत्नावली"
+          },
+          "type": "नाटिका",
+          "chapter": "४ (अङ्काः)",
+          "source": "वृहत्कथा",
+          "hero": "उदयनः",
+          "heroine": "रत्नावली (सागरिका)"
+        },
+        {
+          "name": {
+            "en": "Priyadarshika",
+            "dev": "प्रियदर्शिका"
+          },
+          "type": "नाटिका",
+          "chapter": "४ (अङ्काः)",
+          "source": "वृहत्कथा",
+          "hero": "उदयनः",
+          "heroine": "प्रियदर्शिका (आरण्यिका)"
+        },
+        {
+          "name": {
+            "en": "Nagananda",
+            "dev": "नागानन्दः"
+          },
+          "type": "नाटकम्",
+          "chapter": "५ (अङ्काः)",
+          "source": "वृहत्कथा",
+          "hero": "जीमूतवाहनः",
+          "heroine": "मलयवती"
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Bhatti",
+        "dev": "भट्टिः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Bhattikavya",
+            "dev": "भट्टिकाव्यम् (रावणबधकाव्यम्)"
+          },
+          "type": "महाकाव्यम्",
+          "chapter": "२२ (सर्गाः)",
+          "source": "रामायणम्",
+          "hero": "रामचन्द्रः",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Ishwarakrishna",
+        "dev": "ईश्वरकृष्णः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Sankhyakarika",
+            "dev": "सांख्यकारिका"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Sadanandayogindra",
+        "dev": "सदानन्दयोगीन्द्रः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Vedantasara",
+            "dev": "वेदान्तसारः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Annanbhatta",
+        "dev": "अन्नंभट्टः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Tarkasangraha",
+            "dev": "तर्कसंग्रहः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Keshavamishra",
+        "dev": "केशवमिश्रः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Tarkabhasa",
+            "dev": "तर्कभाषा"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Lougakshibhaskara",
+        "dev": "लौगाक्षिभास्करः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Arthasangraha",
+            "dev": "अर्थसंग्रहः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Patanjali",
+        "dev": "पतञ्जलिः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Yogasutra",
+            "dev": "योगसूत्रः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "४ (पादाः)",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Maharshi Badrayana",
+        "dev": "महर्षिः वादरायणः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Brahmasutra",
+            "dev": "ब्रह्मसूत्रः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "४ (अध्यायाः)",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Viswanathanayapanchanana",
+        "dev": "विश्वनाथन्यायपञ्चानन"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Nayasiddhantamuktavali",
+            "dev": "न्यायसिद्धान्तमुक्तावली"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Madhavacharya",
+        "dev": "माधवाचार्य"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Sarvadarsanasangraha",
+            "dev": "सर्वदर्शनसंग्रहः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Jayrashibhatta",
+        "dev": "जयराशिभट्ट"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Tattvopaplavasingha",
+            "dev": "तत्त्तोपप्लवसिंहम्"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Gunaratna",
+        "dev": "गुणरत्नः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Tarkarahasyadipika",
+            "dev": "तर्करहस्यदीपिका"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Haribhadrasuri",
+        "dev": "हरिभद्रसूरि"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Shadadarsanasamuchchaya",
+            "dev": "षडदर्शनसमुच्चयः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Sadanandayati",
+        "dev": "सदानन्दयति"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Advaitabrahmasiddhi",
+            "dev": "अद्वैतव्रह्मसिद्धि"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Bhaskara",
+        "dev": "भास्करः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Vedantasutra",
+            "dev": "वेदान्तसूत्रः"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    },
+    {
+      "author": {
+        "en": "Jayantabhatta",
+        "dev": "जयन्तभट्टः"
+      },
+      "books": [
+        {
+          "name": {
+            "en": "Nyayamanjari",
+            "dev": "न्यायमञ्जरि"
+          },
+          "type": "दर्शनग्रन्थः",
+          "chapter": "",
+          "source": "",
+          "hero": "",
+          "heroine": ""
+        }
+      ]
+    }
+  ]
+}
